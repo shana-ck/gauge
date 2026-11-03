@@ -16,15 +16,15 @@ function closeModal() {
 
 function setPrediction(angleVal) {
   if (angleVal <= 45) {
-    prediction.textContent = "Strong Trump";
+    prediction.textContent = "Strong GOP";
   } else if (angleVal > 45 && angleVal < 90) {
-    prediction.textContent = "Lean Trump";
+    prediction.textContent = "Lean GOP";
   } else if (angleVal === 90) {
     prediction.textContent = "Toss-up";
   } else if (angleVal > 90 && angleVal < 135) {
-    prediction.textContent = "Lean Harris";
+    prediction.textContent = "Lean Democrat";
   } else if (angleVal >= 135) {
-    prediction.textContent = "Strong Harris";
+    prediction.textContent = "Strong Democrat";
   }
 }
 
